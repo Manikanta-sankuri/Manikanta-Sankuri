@@ -23,3 +23,37 @@ I'm a Computer Science Engineering graduate and an aspiring Data Analyst passion
 - 💼 Open to Data Analyst, SQL Analyst and Business Analyst opportunities.
 
 ---
+## 🛠️ Technical Skills
+
+### Programming & Databases
+
+![Python](https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=CBB68A)
+![SQL](https://img.shields.io/badge/SQL-111111?style=for-the-badge&logoColor=CBB68A)
+![MySQL](https://img.shields.io/badge/MySQL-111111?style=for-the-badge&logo=mysql&logoColor=CBB68A)
+
+### Data Analysis & Visualization
+
+![Pandas](https://img.shields.io/badge/Pandas-111111?style=for-the-badge&logo=pandas&logoColor=CBB68A)
+![NumPy](https://img.shields.io/badge/NumPy-111111?style=for-the-badge&logo=numpy&logoColor=CBB68A)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-111111?style=for-the-badge&logoColor=CBB68A)
+![Seaborn](https://img.shields.io/badge/Seaborn-111111?style=for-the-badge&logoColor=CBB68A)
+
+### Business Intelligence
+
+![Power BI](https://img.shields.io/badge/Power%20BI-111111?style=for-the-badge&logo=powerbi&logoColor=CBB68A)
+![DAX](https://img.shields.io/badge/DAX-111111?style=for-the-badge)
+![Power Query](https://img.shields.io/badge/Power%20Query-111111?style=for-the-badge)
+
+### Machine Learning & Deployment
+
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-111111?style=for-the-badge&logo=scikitlearn&logoColor=CBB68A)
+![Streamlit](https://img.shields.io/badge/Streamlit-111111?style=for-the-badge&logo=streamlit&logoColor=CBB68A)
+
+### Development Tools
+
+![Jupyter](https://img.shields.io/badge/Jupyter-111111?style=for-the-badge&logo=jupyter&logoColor=CBB68A)
+![VS Code](https://img.shields.io/badge/VS%20Code-111111?style=for-the-badge&logo=visualstudiocode&logoColor=CBB68A)
+![Git](https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=CBB68A)
+![GitHub](https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=CBB68A)
+
+---
