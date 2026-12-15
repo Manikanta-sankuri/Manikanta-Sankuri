@@ -57,3 +57,44 @@ I'm a Computer Science Engineering graduate and an aspiring Data Analyst passion
 ![GitHub](https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=CBB68A)
 
 ---
+## 🚀 Featured Projects
+
+### 01. Mobile Usage Addiction Prediction
+
+An end-to-end machine learning project designed to predict mobile usage addiction through data preprocessing, exploratory data analysis, model training, evaluation and an interactive Streamlit application.
+
+**Tech Stack:** Python, Pandas, Scikit-learn, Streamlit
+
+[![View Repository](https://img.shields.io/badge/View_Repository-111111?style=for-the-badge&logo=github&logoColor=CBB68A)](https://github.com/Manikanta-sankuri/Mobile-Usage-Addiction-Prediction)
+
+---
+
+### 02. E-commerce Sales Performance Analysis
+
+An interactive Power BI project analyzing revenue trends, customer behavior, order performance and product sales to support data-driven business decisions.
+
+**Tech Stack:** Power BI, DAX, Power Query, Data Modeling
+
+[![View Repository](https://img.shields.io/badge/View_Repository-111111?style=for-the-badge&logo=github&logoColor=CBB68A)](https://github.com/Manikanta-sankuri/Ecommerce-PowerBI-Analysis)
+
+---
+
+### 03. Retail Business Analysis
+
+An exploratory data analysis project focused on understanding retail business data, identifying trends, visualizing patterns and extracting meaningful business insights.
+
+**Tech Stack:** Python, Pandas, NumPy, Matplotlib, Seaborn
+
+[![View Repository](https://img.shields.io/badge/View_Repository-111111?style=for-the-badge&logo=github&logoColor=CBB68A)](https://github.com/Manikanta-sankuri/EDA-Retail-Business-Analysis)
+
+---
+
+### 04. Book Store Sales Analysis
+
+A SQL-based project analyzing bookstore revenue, customer purchasing behavior, author and genre performance, monthly sales trends and inventory levels.
+
+**Tech Stack:** SQL, MySQL, MySQL Workbench
+
+[![View Repository](https://img.shields.io/badge/View_Repository-111111?style=for-the-badge&logo=github&logoColor=CBB68A)](https://github.com/Manikanta-sankuri/Book-Store-SQL-Analysis)
+
+---
