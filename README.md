@@ -98,3 +98,32 @@ A SQL-based project analyzing bookstore revenue, customer purchasing behavior, a
 [![View Repository](https://img.shields.io/badge/View_Repository-111111?style=for-the-badge&logo=github&logoColor=CBB68A)](https://github.com/Manikanta-sankuri/Book-Store-SQL-Analysis)
 
 ---
+## 📝 Technical Blogs
+
+I enjoy sharing my knowledge and learning experiences through technical articles on Data Science, Python and Machine Learning.
+
+### 01. Evaluation Metrics in Machine Learning — Regression & Classification
+
+Exploring classification and regression evaluation metrics, mathematical formulas, practical examples and real-world applications.
+
+[![Read Article](https://img.shields.io/badge/Read_Article-111111?style=for-the-badge&logo=medium&logoColor=CBB68A)](https://medium.com/@sankurimanikanta05/evaluation-metrics-in-machine-learning-regression-classification-c3484bbd56db)
+
+### 02. Image Processing Using Python: Understanding Images, Pixels, Arrays & OpenCV
+
+A beginner-friendly guide to digital images, pixels, NumPy arrays, color channels and practical image processing using OpenCV.
+
+[![Read Article](https://img.shields.io/badge/Read_Article-111111?style=for-the-badge&logo=medium&logoColor=CBB68A)](https://medium.com/@sankurimanikanta05/image-processing-using-python-understanding-images-pixels-arrays-opencv-7628088dc186)
+
+### 03. Machine Learning Explained: From Raw Data to Real-World Predictions
+
+An introduction to Machine Learning fundamentals and the end-to-end ML pipeline.
+
+[![Read Article](https://img.shields.io/badge/Read_Article-111111?style=for-the-badge&logo=medium&logoColor=CBB68A)](https://medium.com/@sankurimanikanta05/machine-learning-explained-from-raw-data-to-real-world-predictions-156e19c7873b)
+
+<p align="center">
+  <a href="https://medium.com/@Manikantasankuri">
+    <img src="https://img.shields.io/badge/View_All_Articles_on_Medium-111111?style=for-the-badge&logo=medium&logoColor=CBB68A" />
+  </a>
+</p>
+
+---
