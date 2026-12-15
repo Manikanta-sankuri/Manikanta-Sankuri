@@ -140,3 +140,18 @@ An introduction to Machine Learning fundamentals and the end-to-end ML pipeline.
 - 🔍 Practical experience in **Exploratory Data Analysis and Data Preprocessing**
 
 ---
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Manikanta-sankuri&show_icons=true&bg_color=111111&title_color=CBB68A&text_color=FFFFFF&icon_color=CBB68A&border_color=CBB68A" alt="GitHub Stats" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Manikanta-sankuri&background=111111&border=CBB68A&stroke=CBB68A&ring=CBB68A&fire=CBB68A&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=CBB68A&sideLabels=CBB68A&dates=C0C0C0" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Manikanta-sankuri&layout=compact&bg_color=111111&title_color=CBB68A&text_color=FFFFFF&border_color=CBB68A" alt="Most Used Languages" />
+</p>
+
+---
