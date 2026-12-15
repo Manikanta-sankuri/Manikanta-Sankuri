@@ -140,3 +140,33 @@ An introduction to Machine Learning fundamentals and the end-to-end ML pipeline.
 - 🔍 Practical experience in **Exploratory Data Analysis and Data Preprocessing**
 
 ---
+## 🤝 Let's Connect
+
+<p align="center">
+  I'm open to Data Analyst, SQL Analyst and Business Analyst opportunities, professional networking and collaborations.
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/manikanta-sankuri-49a5b42b7/">
+    <img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=CBB68A" alt="LinkedIn" />
+  </a>
+  <a href="https://medium.com/@Manikantasankuri">
+    <img src="https://img.shields.io/badge/Medium-111111?style=for-the-badge&logo=medium&logoColor=CBB68A" alt="Medium" />
+  </a>
+  <a href="mailto:manikantasankuri19@gmail.com">
+    <img src="https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=CBB68A" alt="Email" />
+  </a>
+  <a href="https://github.com/Manikanta-sankuri">
+    <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=CBB68A" alt="GitHub" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>"Turning data into insights, and insights into impact."</i>
+</p>
+
+<p align="center">
+  <b>✨ Thank you for visiting my profile!</b>
+</p>
