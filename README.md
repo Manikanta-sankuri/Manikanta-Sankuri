@@ -127,3 +127,16 @@ An introduction to Machine Learning fundamentals and the end-to-end ML pipeline.
 </p>
 
 ---
+## 🏆 Achievements:
+
+- 🚀 Completed multiple **End-to-End Data Analytics and Machine Learning Projects**
+- 📝 Published **Technical Articles on Medium**
+- 🎓 Completed training in **Data Analytics and Machine Learning**
+- 📊 Hands-on experience in **Data Analysis and Business Intelligence**
+- 🐍 Practical experience with **Python, SQL and Power BI**
+- 🤖 Experience in **Machine Learning Model Development and Evaluation**
+- 📈 Developed **Interactive Dashboards and Data Visualizations**
+- 💻 Built **Machine Learning Applications using Streamlit**
+- 🔍 Practical experience in **Exploratory Data Analysis and Data Preprocessing**
+
+---
