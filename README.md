@@ -98,6 +98,16 @@ A SQL-based project analyzing bookstore revenue, customer purchasing behavior, a
 [![View Repository](https://img.shields.io/badge/View_Repository-111111?style=for-the-badge&logo=github&logoColor=CBB68A)](https://github.com/Manikanta-sankuri/Book-Store-SQL-Analysis)
 
 ---
+
+### 05. Movie Explorer Management System
+
+A Python-based application designed to explore and manage movie information, demonstrating practical programming, data handling and problem-solving skills.
+
+**Tech Stack:** Python
+
+[![View Repository](https://img.shields.io/badge/View_Repository-111111?style=for-the-badge&logo=github&logoColor=CBB68A)](https://github.com/Manikanta-sankuri/Movie-Explorer-Management-System)
+
+---
 ## 📝 Technical Blogs
 
 I enjoy sharing my knowledge and learning experiences through technical articles on Data Science, Python and Machine Learning.
